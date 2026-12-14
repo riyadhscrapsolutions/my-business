@@ -183,11 +183,11 @@ const translations = {
         contactSub: "Serving all areas across Riyadh. Get a free quote in minutes.",
         contactBtn: "📞 Call Now: +966 57 471 2106",
         contactLocation: "📍 Sulayman Bin Yaseer, Riyadh",
-        contactHours: "🕒 Sat–Thu: 7 AM – 9 PM | Fri Closed",
+        contactHours: "🕒 Open 24 hours, 7 days",
         
         // ===== FOOTER =====
         footerLocation: "📍 Sulayman Bin Yaseer, Riyadh",
-        footerHours: "🕒 Sat–Thu: 7 AM – 9 PM",
+        footerHours: "🕒 Open 24 hours, 7 days",
         footerCopyright: "&copy; 2026 <strong>Riyadh Scrap Solutions</strong>. All rights reserved.",
         footerLinkHome: "Home",
         footerLinkServices: "Services",
@@ -245,7 +245,7 @@ const translations = {
         copperCTAText: "Get a free quote and same-day pickup. We pay instant cash!",
         copperCTABtn: "📞 Call Now: +966 57 471 2106",
         copperLocation: "📍 Sulayman Bin Yaseer, Riyadh",
-        copperHours: "🕒 Sat–Thu: 7 AM – 9 PM",
+        copperHours: "🕒 Open 24 hours, 7 days",
         copperWhatsApp: "WhatsApp",
         
         // ============================================================
@@ -291,7 +291,7 @@ const translations = {
         aluminumCTAText: "Get a free quote and same-day pickup. We pay instant cash!",
         aluminumCTABtn: "📞 Call Now: +966 57 471 2106",
         aluminumLocation: "📍 Sulayman Bin Yaseer, Riyadh",
-        aluminumHours: "🕒 Sat–Thu: 7 AM – 9 PM",
+        aluminumHours: "🕒 Open 24 hours, 7 days",
         aluminumWhatsApp: "WhatsApp"
     },
     
@@ -477,11 +477,11 @@ const translations = {
         contactSub: "نخدم جميع مناطق الرياض. احصل على عرض سعر مجاني في دقائق.",
         contactBtn: "📞 اتصل الآن: +966 57 471 2106",
         contactLocation: "📍 سليمان بن يسير، الرياض",
-        contactHours: "🕒 السبت–الخميس: 7 ص – 9 م | الجمعة مغلق",
+        contactHours: "🕒 مفتوح 24 ساعة، 7 أيام في الأسبوع",
         
         // ===== FOOTER =====
         footerLocation: "📍 سليمان بن يسير، الرياض",
-        footerHours: "🕒 السبت–الخميس: 7 ص – 9 م",
+        footerHours: "🕒 مفتوح 24 ساعة، 7 أيام في الأسبوع",
         footerCopyright: "&copy; 2026 <strong>حلول الخردة الرياض</strong>. جميع الحقوق محفوظة.",
         footerLinkHome: "الرئيسية",
         footerLinkServices: "خدماتنا",
@@ -539,7 +539,7 @@ const translations = {
         copperCTAText: "احصل على عرض سعر مجاني ونقل في نفس اليوم. ندفع نقداً فورياً!",
         copperCTABtn: "📞 اتصل الآن: +966 57 471 2106",
         copperLocation: "📍 سليمان بن يسير، الرياض",
-        copperHours: "🕒 السبت–الخميس: 7 ص – 9 م",
+        copperHours: "🕒 مفتوح 24 ساعة، 7 أيام في الأسبوع",
         copperWhatsApp: "واتساب",
         
         // ============================================================
@@ -585,7 +585,7 @@ const translations = {
         aluminumCTAText: "احصل على عرض سعر مجاني ونقل في نفس اليوم. ندفع نقداً فورياً!",
         aluminumCTABtn: "📞 اتصل الآن: +966 57 471 2106",
         aluminumLocation: "📍 سليمان بن يسير، الرياض",
-        aluminumHours: "🕒 السبت–الخميس: 7 ص – 9 م",
+        aluminumHours: "🕒 مفتوح 24 ساعة، 7 أيام في الأسبوع",
         aluminumWhatsApp: "واتساب"
     },
     
@@ -771,11 +771,11 @@ const translations = {
         contactSub: "Naglilingkod sa lahat ng lugar sa Riyadh. Kumuha ng libreng quote sa ilang minuto.",
         contactBtn: "📞 Tumawag Ngayon: +966 57 471 2106",
         contactLocation: "📍 Sulayman Bin Yaseer, Riyadh",
-        contactHours: "🕒 Sab–Hue: 7 AM – 9 PM | Biyernes Sarado",
+        contactHours: "🕒 Bukas 24 oras, 7 araw",
         
         // ===== FOOTER =====
         footerLocation: "📍 Sulayman Bin Yaseer, Riyadh",
-        footerHours: "🕒 Sab–Hue: 7 AM – 9 PM",
+        footerHours: "🕒 Bukas 24 oras, 7 araw",
         footerCopyright: "&copy; 2026 <strong>Riyadh Scrap Solutions</strong>. Lahat ng karapatan ay nakalaan.",
         footerLinkHome: "Home",
         footerLinkServices: "Serbisyo",
@@ -833,7 +833,7 @@ const translations = {
         copperCTAText: "Kumuha ng libreng quote at pickup sa parehong araw. Nagbabayad kami ng instant cash!",
         copperCTABtn: "📞 Tumawag Ngayon: +966 57 471 2106",
         copperLocation: "📍 Sulayman Bin Yaseer, Riyadh",
-        copperHours: "🕒 Sab–Hue: 7 AM – 9 PM",
+        copperHours: "🕒 Bukas 24 oras, 7 araw",
         copperWhatsApp: "WhatsApp",
         
         // ============================================================
@@ -879,7 +879,7 @@ const translations = {
         aluminumCTAText: "Kumuha ng libreng quote at pickup sa parehong araw. Nagbabayad kami ng instant cash!",
         aluminumCTABtn: "📞 Tumawag Ngayon: +966 57 471 2106",
         aluminumLocation: "📍 Sulayman Bin Yaseer, Riyadh",
-        aluminumHours: "🕒 Sab–Hue: 7 AM – 9 PM",
+        aluminumHours: "🕒 Bukas 24 oras, 7 araw",
         aluminumWhatsApp: "WhatsApp"
     },
     
@@ -1065,11 +1065,11 @@ const translations = {
         contactSub: "रियाद के सभी क्षेत्रों में सेवा। मिनटों में एक मुफ्त कोट प्राप्त करें।",
         contactBtn: "📞 अभी कॉल करें: +966 57 471 2106",
         contactLocation: "📍 सुलेमान बिन यासिर, रियाद",
-        contactHours: "🕒 शनि–गुरु: सुबह 7 – रात 9 | शुक्रवार बंद",
+        contactHours: "🕒 24 घंटे, सप्ताह के 7 दिन खुला",
         
         // ===== FOOTER =====
         footerLocation: "📍 सुलेमान बिन यासिर, रियाद",
-        footerHours: "🕒 शनि–गुरु: सुबह 7 – रात 9",
+        footerHours: "🕒 24 घंटे, सप्ताह के 7 दिन खुला",
         footerCopyright: "&copy; 2026 <strong>रियाद स्क्रैप सॉल्यूशंस</strong>. सभी अधिकार सुरक्षित।",
         footerLinkHome: "होम",
         footerLinkServices: "सेवाएँ",
@@ -1127,7 +1127,7 @@ const translations = {
         copperCTAText: "मुफ्त कोट और उसी दिन पिकअप प्राप्त करें। हम तुरंत नकद भुगतान करते हैं!",
         copperCTABtn: "📞 अभी कॉल करें: +966 57 471 2106",
         copperLocation: "📍 सुलेमान बिन यासिर, रियाद",
-        copperHours: "🕒 शनि–गुरु: सुबह 7 – रात 9",
+        copperHours: "🕒 24 घंटे, सप्ताह के 7 दिन खुला",
         copperWhatsApp: "WhatsApp",
         
         // ============================================================
@@ -1173,7 +1173,7 @@ const translations = {
         aluminumCTAText: "मुफ्त कोट और उसी दिन पिकअप प्राप्त करें। हम तुरंत नकद भुगतान करते हैं!",
         aluminumCTABtn: "📞 अभी कॉल करें: +966 57 471 2106",
         aluminumLocation: "📍 सुलेमान बिन यासिर, रियाद",
-        aluminumHours: "🕒 शनि–गुरु: सुबह 7 – रात 9",
+        aluminumHours: "🕒 24 घंटे, सप्ताह के 7 दिन खुला",
         aluminumWhatsApp: "WhatsApp"
     }
 };
