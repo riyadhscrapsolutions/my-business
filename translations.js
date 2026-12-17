@@ -33,13 +33,13 @@ const translations = {
         
         // ===== ABOUT SECTION (HOME PAGE) =====
         aboutTitle: "Welcome to <span>Riyadh Scrap Solutions</span>",
-        aboutSub: "Your trusted scrap partner across the Kingdom.",
+        aboutSub: "Your trusted scrap partner in Riyadh — pickup only, across all Riyadh neighbourhoods.",
         aboutHeading: "Who We Are",
-        aboutText: "We specialize in buying and selling all kinds of scrap materials across the Kingdom at very affordable prices. Our services include scrap collection, instant cash payments, free delivery, building demolition, and rubbish removal.",
+        aboutText: "We buy all kinds of scrap materials in Riyadh only, at fair market prices. Our services include free scrap pickup from your location, instant cash payment, building demolition scrap removal, and rubbish removal. We come to you — there are no walk-in visits.",
         aboutDealHeading: "We deal in:",
         offerHeading: "✨ What We Offer",
         offer1: "Instant cash payment upon completion",
-        offer2: "Free scrap pickup and delivery",
+        offer2: "Free scrap pickup from your location in Riyadh",
         offer3: "Free building demolition service",
         offer4: "Free rubbish removal for building properties",
         valuableHeading: "🏢 Valuable Scrap We Remove From Buildings:",
@@ -179,14 +179,14 @@ const translations = {
         socialSub: "Follow us on social media for updates and offers.",
         
         // ===== CONTACT SECTION (HOME PAGE) =====
-        contactTitle: "📞 Call or <span>Visit</span> Today",
+        contactTitle: "📞 Call or <span>WhatsApp</span> Today",
         contactSub: "Serving all areas across Riyadh. Get a free quote in minutes.",
         contactBtn: "📞 Call Now: +966 57 471 2106",
-        contactLocation: "📍 Sulayman Bin Yaseer, Riyadh",
+        contactLocation: "📍 Serving all areas of Riyadh — pickup only, no walk-in visits",
         contactHours: "🕒 Open 24 hours, 7 days",
         
         // ===== FOOTER =====
-        footerLocation: "📍 Sulayman Bin Yaseer, Riyadh",
+        footerLocation: "📍 Serving all areas of Riyadh — pickup only, no walk-in visits",
         footerHours: "🕒 Open 24 hours, 7 days",
         footerCopyright: "&copy; 2026 <strong>Riyadh Scrap Solutions</strong>. All rights reserved.",
         footerLinkHome: "Home",
@@ -244,7 +244,7 @@ const translations = {
         copperCTATitle: "📞 Sell <span style='color:#e8a838;'>Copper Scrap</span> Today",
         copperCTAText: "Get a free quote and same-day pickup. We pay instant cash!",
         copperCTABtn: "📞 Call Now: +966 57 471 2106",
-        copperLocation: "📍 Sulayman Bin Yaseer, Riyadh",
+        copperLocation: "📍 Serving all areas of Riyadh — pickup only, no walk-in visits",
         copperHours: "🕒 Open 24 hours, 7 days",
         copperWhatsApp: "WhatsApp",
         
@@ -290,7 +290,7 @@ const translations = {
         aluminumCTATitle: "📞 Sell <span style='color:#c0c0c0;'>Aluminum Scrap</span> Today",
         aluminumCTAText: "Get a free quote and same-day pickup. We pay instant cash!",
         aluminumCTABtn: "📞 Call Now: +966 57 471 2106",
-        aluminumLocation: "📍 Sulayman Bin Yaseer, Riyadh",
+        aluminumLocation: "📍 Serving all areas of Riyadh — pickup only, no walk-in visits",
         aluminumHours: "🕒 Open 24 hours, 7 days",
         aluminumWhatsApp: "WhatsApp"
     },
@@ -327,13 +327,13 @@ const translations = {
         
         // ===== ABOUT SECTION (HOME PAGE) =====
         aboutTitle: "مرحباً بكم في <span>حلول الخردة الرياض</span>",
-        aboutSub: "شريككم الموثوق للخردة في جميع أنحاء المملكة.",
+        aboutSub: "شريككم الموثوق لشراء السكراب في الرياض فقط — استلام من موقعك في جميع أحياء الرياض.",
         aboutHeading: "من نحن",
-        aboutText: "نحن متخصصون في شراء وبيع جميع أنواع مواد الخردة في جميع أنحاء المملكة بأسعار مناسبة جداً. تشمل خدماتنا جمع الخردة، الدفع النقدي الفوري، التوصيل المجاني، هدم المباني، وإزالة الأنقاض.",
+        aboutText: "نشتري جميع أنواع السكراب في الرياض فقط بأسعار سوق عادلة. تشمل خدماتنا الاستلام المجاني من موقعك، والدفع النقدي الفوري، وإزالة سكراب هدم المباني والأنقاض. نأتي إليك في موقعك — لا توجد زيارات للمقر.",
         aboutDealHeading: "نتعامل في:",
         offerHeading: "✨ ما نقدمه",
         offer1: "دفع نقدي فوري عند الانتهاء",
-        offer2: "نقل مجاني للخردة والتوصيل",
+        offer2: "استلام مجاني للسكراب من موقعك في الرياض",
         offer3: "خدمة هدم المباني مجاناً",
         offer4: "إزالة الأنقاض مجاناً للمباني",
         valuableHeading: "🏢 خردة قيمة نزيلها من المباني:",
@@ -473,14 +473,14 @@ const translations = {
         socialSub: "تابعنا على وسائل التواصل الاجتماعي للحصول على التحديثات والعروض.",
         
         // ===== CONTACT SECTION (HOME PAGE) =====
-        contactTitle: "📞 اتصل أو <span>زرنا</span> اليوم",
+        contactTitle: "📞 اتصل أو <span>واتساب</span> اليوم",
         contactSub: "نخدم جميع مناطق الرياض. احصل على عرض سعر مجاني في دقائق.",
         contactBtn: "📞 اتصل الآن: +966 57 471 2106",
-        contactLocation: "📍 سليمان بن يسير، الرياض",
+        contactLocation: "📍 نخدم جميع أحياء الرياض — استلام من موقعك فقط، دون زيارات للمقر",
         contactHours: "🕒 مفتوح 24 ساعة، 7 أيام في الأسبوع",
         
         // ===== FOOTER =====
-        footerLocation: "📍 سليمان بن يسير، الرياض",
+        footerLocation: "📍 نخدم جميع أحياء الرياض — استلام من موقعك فقط، دون زيارات للمقر",
         footerHours: "🕒 مفتوح 24 ساعة، 7 أيام في الأسبوع",
         footerCopyright: "&copy; 2026 <strong>حلول الخردة الرياض</strong>. جميع الحقوق محفوظة.",
         footerLinkHome: "الرئيسية",
@@ -538,7 +538,7 @@ const translations = {
         copperCTATitle: "📞 بيع <span style='color:#e8a838;'>خردة النحاس</span> اليوم",
         copperCTAText: "احصل على عرض سعر مجاني ونقل في نفس اليوم. ندفع نقداً فورياً!",
         copperCTABtn: "📞 اتصل الآن: +966 57 471 2106",
-        copperLocation: "📍 سليمان بن يسير، الرياض",
+        copperLocation: "📍 نخدم جميع أحياء الرياض — استلام من موقعك فقط، دون زيارات للمقر",
         copperHours: "🕒 مفتوح 24 ساعة، 7 أيام في الأسبوع",
         copperWhatsApp: "واتساب",
         
@@ -584,7 +584,7 @@ const translations = {
         aluminumCTATitle: "📞 بيع <span style='color:#c0c0c0;'>خردة الألومنيوم</span> اليوم",
         aluminumCTAText: "احصل على عرض سعر مجاني ونقل في نفس اليوم. ندفع نقداً فورياً!",
         aluminumCTABtn: "📞 اتصل الآن: +966 57 471 2106",
-        aluminumLocation: "📍 سليمان بن يسير، الرياض",
+        aluminumLocation: "📍 نخدم جميع أحياء الرياض — استلام من موقعك فقط، دون زيارات للمقر",
         aluminumHours: "🕒 مفتوح 24 ساعة، 7 أيام في الأسبوع",
         aluminumWhatsApp: "واتساب"
     },
@@ -621,13 +621,13 @@ const translations = {
         
         // ===== ABOUT SECTION (HOME PAGE) =====
         aboutTitle: "Maligayang Pagdating sa <span>Riyadh Scrap Solutions</span>",
-        aboutSub: "Ang iyong pinagkakatiwalaang kasosyo sa scrap sa buong Kaharian.",
+        aboutSub: "Ang iyong pinagkakatiwalaang kasosyo sa scrap sa Riyadh lamang — pickup mula sa iyong lokasyon sa lahat ng lugar sa Riyadh.",
         aboutHeading: "Sino Kami",
-        aboutText: "Dalubhasa kami sa pagbili at pagbebenta ng lahat ng uri ng mga materyales na scrap sa buong Kaharian sa napaka-abot-kayang presyo. Kasama sa aming mga serbisyo ang koleksyon ng scrap, instant cash payments, libreng delivery, demolition ng gusali, at pagtatanggal ng basura.",
+        aboutText: "Bumibili kami ng lahat ng uri ng scrap sa Riyadh lamang sa patas na presyo. Kasama sa serbisyo ang libreng pickup mula sa iyong lokasyon, instant cash, pagtanggal ng demolition scrap at basura. Kami ang pupunta sa iyo — walang walk-in visits.",
         aboutDealHeading: "Nakikitungo kami sa:",
         offerHeading: "✨ Ano ang Inaalok Namin",
         offer1: "Instant cash payment pagkatapos ng pickup",
-        offer2: "Libreng scrap pickup at delivery",
+        offer2: "Libreng scrap pickup mula sa iyong lokasyon sa Riyadh",
         offer3: "Libreng serbisyo sa demolisyon ng gusali",
         offer4: "Libreng pagtatanggal ng basura para sa mga gusali",
         valuableHeading: "🏢 Mahahalagang Scrap na Inaalis Namin sa mga Gusali:",
@@ -767,14 +767,14 @@ const translations = {
         socialSub: "Sundan kami sa social media para sa mga update at alok.",
         
         // ===== CONTACT SECTION (HOME PAGE) =====
-        contactTitle: "📞 Tumawag o <span>Bisitahin</span> Ngayon",
+        contactTitle: "📞 Tumawag o <span>WhatsApp</span> Ngayon",
         contactSub: "Naglilingkod sa lahat ng lugar sa Riyadh. Kumuha ng libreng quote sa ilang minuto.",
         contactBtn: "📞 Tumawag Ngayon: +966 57 471 2106",
-        contactLocation: "📍 Sulayman Bin Yaseer, Riyadh",
+        contactLocation: "📍 Serving all areas of Riyadh — pickup only, no walk-in visits",
         contactHours: "🕒 Bukas 24 oras, 7 araw",
         
         // ===== FOOTER =====
-        footerLocation: "📍 Sulayman Bin Yaseer, Riyadh",
+        footerLocation: "📍 Serving all areas of Riyadh — pickup only, no walk-in visits",
         footerHours: "🕒 Bukas 24 oras, 7 araw",
         footerCopyright: "&copy; 2026 <strong>Riyadh Scrap Solutions</strong>. Lahat ng karapatan ay nakalaan.",
         footerLinkHome: "Home",
@@ -832,7 +832,7 @@ const translations = {
         copperCTATitle: "📞 Ibenta ang <span style='color:#e8a838;'>Copper Scrap</span> Ngayon",
         copperCTAText: "Kumuha ng libreng quote at pickup sa parehong araw. Nagbabayad kami ng instant cash!",
         copperCTABtn: "📞 Tumawag Ngayon: +966 57 471 2106",
-        copperLocation: "📍 Sulayman Bin Yaseer, Riyadh",
+        copperLocation: "📍 Serving all areas of Riyadh — pickup only, no walk-in visits",
         copperHours: "🕒 Bukas 24 oras, 7 araw",
         copperWhatsApp: "WhatsApp",
         
@@ -878,7 +878,7 @@ const translations = {
         aluminumCTATitle: "📞 Ibenta ang <span style='color:#c0c0c0;'>Aluminum Scrap</span> Ngayon",
         aluminumCTAText: "Kumuha ng libreng quote at pickup sa parehong araw. Nagbabayad kami ng instant cash!",
         aluminumCTABtn: "📞 Tumawag Ngayon: +966 57 471 2106",
-        aluminumLocation: "📍 Sulayman Bin Yaseer, Riyadh",
+        aluminumLocation: "📍 Serving all areas of Riyadh — pickup only, no walk-in visits",
         aluminumHours: "🕒 Bukas 24 oras, 7 araw",
         aluminumWhatsApp: "WhatsApp"
     },
@@ -915,13 +915,13 @@ const translations = {
         
         // ===== ABOUT SECTION (HOME PAGE) =====
         aboutTitle: "<span>रियाद स्क्रैप सॉल्यूशंस</span> में आपका स्वागत है",
-        aboutSub: "पूरे राज्य में आपका भरोसेमंद स्क्रैप पार्टनर।",
+        aboutSub: "रियाद में ही आपका भरोसेमंद स्क्रैप पार्टनर — आपके स्थान से पिकअप, रियाद के सभी इलाकों में।",
         aboutHeading: "हम कौन हैं",
-        aboutText: "हम पूरे राज्य में सभी प्रकार की स्क्रैप सामग्री खरीदने और बेचने में विशेषज्ञ हैं। हमारी सेवाओं में स्क्रैप संग्रह, तुरंत नकद भुगतान, मुफ्त डिलीवरी, भवन विध्वंस, और कचरा हटाना शामिल है।",
+        aboutText: "हम केवल रियाद में सभी प्रकार का स्क्रैप उचित बाज़ार भाव पर खरीदते हैं। हमारी सेवाओं में आपके स्थान से मुफ्त पिकअप, तुरंत नकद भुगतान, भवन विध्वंस स्क्रैप और कचरा हटाना शामिल है। हम आपके पास आते हैं — वॉक-इन विज़िट नहीं है।",
         aboutDealHeading: "हम इसमें कारोबार करते हैं:",
         offerHeading: "✨ हम क्या प्रदान करते हैं",
         offer1: "पिकअप पूरा होने पर तुरंत नकद भुगतान",
-        offer2: "मुफ्त स्क्रैप पिकअप और डिलीवरी",
+        offer2: "रियाद में आपके स्थान से मुफ्त स्क्रैप पिकअप",
         offer3: "मुफ्त भवन विध्वंस सेवा",
         offer4: "भवन संपत्तियों के लिए मुफ्त कचरा हटाना",
         valuableHeading: "🏢 मूल्यवान स्क्रैप जो हम इमारतों से हटाते हैं:",
@@ -1061,14 +1061,14 @@ const translations = {
         socialSub: "अपडेट और ऑफर के लिए सोशल मीडिया पर हमें फॉलो करें।",
         
         // ===== CONTACT SECTION (HOME PAGE) =====
-        contactTitle: "📞 आज <span>कॉल करें या विज़िट करें</span>",
+        contactTitle: "📞 आज <span>कॉल या WhatsApp करें</span>",
         contactSub: "रियाद के सभी क्षेत्रों में सेवा। मिनटों में एक मुफ्त कोट प्राप्त करें।",
         contactBtn: "📞 अभी कॉल करें: +966 57 471 2106",
-        contactLocation: "📍 सुलेमान बिन यासिर, रियाद",
+        contactLocation: "📍 रियाद के सभी इलाकों में सेवा — केवल आपके स्थान से पिकअप, वॉक-इन विज़िट नहीं",
         contactHours: "🕒 24 घंटे, सप्ताह के 7 दिन खुला",
         
         // ===== FOOTER =====
-        footerLocation: "📍 सुलेमान बिन यासिर, रियाद",
+        footerLocation: "📍 रियाद के सभी इलाकों में सेवा — केवल आपके स्थान से पिकअप, वॉक-इन विज़िट नहीं",
         footerHours: "🕒 24 घंटे, सप्ताह के 7 दिन खुला",
         footerCopyright: "&copy; 2026 <strong>रियाद स्क्रैप सॉल्यूशंस</strong>. सभी अधिकार सुरक्षित।",
         footerLinkHome: "होम",
@@ -1126,7 +1126,7 @@ const translations = {
         copperCTATitle: "📞 आज <span style='color:#e8a838;'>कॉपर स्क्रैप</span> बेचें",
         copperCTAText: "मुफ्त कोट और उसी दिन पिकअप प्राप्त करें। हम तुरंत नकद भुगतान करते हैं!",
         copperCTABtn: "📞 अभी कॉल करें: +966 57 471 2106",
-        copperLocation: "📍 सुलेमान बिन यासिर, रियाद",
+        copperLocation: "📍 रियाद के सभी इलाकों में सेवा — केवल आपके स्थान से पिकअप, वॉक-इन विज़िट नहीं",
         copperHours: "🕒 24 घंटे, सप्ताह के 7 दिन खुला",
         copperWhatsApp: "WhatsApp",
         
@@ -1172,7 +1172,7 @@ const translations = {
         aluminumCTATitle: "📞 आज <span style='color:#c0c0c0;'>एल्यूमीनियम स्क्रैप</span> बेचें",
         aluminumCTAText: "मुफ्त कोट और उसी दिन पिकअप प्राप्त करें। हम तुरंत नकद भुगतान करते हैं!",
         aluminumCTABtn: "📞 अभी कॉल करें: +966 57 471 2106",
-        aluminumLocation: "📍 सुलेमान बिन यासिर, रियाद",
+        aluminumLocation: "📍 रियाद के सभी इलाकों में सेवा — केवल आपके स्थान से पिकअप, वॉक-इन विज़िट नहीं",
         aluminumHours: "🕒 24 घंटे, सप्ताह के 7 दिन खुला",
         aluminumWhatsApp: "WhatsApp"
     }
