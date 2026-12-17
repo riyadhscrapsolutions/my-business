@@ -33,9 +33,9 @@ const translations = {
         
         // ===== ABOUT SECTION (HOME PAGE) =====
         aboutTitle: "Welcome to <span>Riyadh Scrap Solutions</span>",
-        aboutSub: "Your trusted scrap partner in Riyadh — pickup only, across all Riyadh neighbourhoods.",
+        aboutSub: "Your trusted scrap partner based in Riyadh — free pickup across all Riyadh neighbourhoods; large/bulk quantities in other Saudi cities by arrangement.",
         aboutHeading: "Who We Are",
-        aboutText: "We buy all kinds of scrap materials in Riyadh only, at fair market prices. Our services include free scrap pickup from your location, instant cash payment, building demolition scrap removal, and rubbish removal. We come to you — there are no walk-in visits.",
+        aboutText: "We buy all kinds of scrap materials across all Riyadh areas at fair market prices. For large/bulk quantities, pickup in other Saudi cities can be arranged depending on scrap type and value (no fixed minimum) — send photos, scrap type, quantity and your city on WhatsApp +966 57 471 2106 to confirm. Our services include free scrap pickup from your location, instant cash payment, building demolition scrap removal, and rubbish removal. We come to you — there are no walk-in visits.",
         aboutDealHeading: "We deal in:",
         offerHeading: "✨ What We Offer",
         offer1: "Instant cash payment upon completion",
@@ -109,8 +109,8 @@ const translations = {
         
         // ===== AREAS SECTION =====
         areasTitle: "Areas We <span>Serve in Riyadh</span>",
-        areasSub: "We provide fast scrap pickup services across all neighborhoods in Riyadh.",
-        areasMore: "📍 <strong style='color: #1a7a3a;'>+ Many More Areas!</strong> Call us for pickup anywhere in Riyadh.",
+        areasSub: "We provide fast scrap pickup services across all neighborhoods in Riyadh. For large/bulk quantities, pickup in other Saudi cities can be arranged depending on scrap type and value (no fixed minimum) — send photos, scrap type, quantity and your city on WhatsApp +966 57 471 2106 to confirm.",
+        areasMore: "📍 <strong style='color: #1a7a3a;'>+ All Riyadh Areas!</strong> For large/bulk quantities in other Saudi cities, WhatsApp photos, quantity and your city to confirm.",
         
         // ===== FAQ SECTION =====
         faqTitle: "Frequently Asked <span>Questions</span>",
@@ -124,7 +124,7 @@ const translations = {
         faq4Q: "🏗️ Do you offer building demolition?",
         faq4A: "Yes! We offer free building demolition and scrap removal for properties. We also remove steel structures, doors, windows, and AC units.",
         faq5Q: "📋 What areas do you serve?",
-        faq5A: "We serve all areas of Riyadh including Al Olaya, Al Malaz, Al Nakheel, Al Muruj, Al Rawdah, and all other neighborhoods across the city.",
+        faq5A: "We serve all areas of Riyadh including Al Olaya, Al Malaz, Al Nakheel, Al Muruj, Al Rawdah, and all other neighborhoods across the city. For large/bulk quantities, pickup in other Saudi cities can be arranged depending on scrap type and value (no fixed minimum) — send photos, scrap type, quantity and your city on WhatsApp +966 57 471 2106 to confirm.",
         faq6Q: "📞 How can I get a quote?",
         faq6A: "Call us at <strong style='color: #1a7a3a;'>+966 57 471 2106</strong> or use our contact form. We'll give you a free quote within minutes!",
         
@@ -180,7 +180,7 @@ const translations = {
         
         // ===== CONTACT SECTION (HOME PAGE) =====
         contactTitle: "📞 Call or <span>WhatsApp</span> Today",
-        contactSub: "Serving all areas across Riyadh. Get a free quote in minutes.",
+        contactSub: "Serving all areas across Riyadh; large/bulk quantities in other Saudi cities by arrangement. Get a free quote in minutes.",
         contactBtn: "📞 Call Now: +966 57 471 2106",
         contactLocation: "📍 Serving all areas of Riyadh — pickup only, no walk-in visits",
         contactHours: "🕒 Open 24 hours, 7 days",
@@ -327,9 +327,9 @@ const translations = {
         
         // ===== ABOUT SECTION (HOME PAGE) =====
         aboutTitle: "مرحباً بكم في <span>حلول الخردة الرياض</span>",
-        aboutSub: "شريككم الموثوق لشراء السكراب في الرياض فقط — استلام من موقعك في جميع أحياء الرياض.",
+        aboutSub: "شريككم الموثوق لشراء السكراب، مقرّنا الرياض — استلام مجاني من موقعك في جميع أحياء الرياض، وللكميات الكبيرة مدن أخرى بالاتفاق.",
         aboutHeading: "من نحن",
-        aboutText: "نشتري جميع أنواع السكراب في الرياض فقط بأسعار سوق عادلة. تشمل خدماتنا الاستلام المجاني من موقعك، والدفع النقدي الفوري، وإزالة سكراب هدم المباني والأنقاض. نأتي إليك في موقعك — لا توجد زيارات للمقر.",
+        aboutText: "نشتري جميع أنواع السكراب في جميع أحياء الرياض بأسعار سوق عادلة. وللكميات الكبيرة يمكن ترتيب الاستلام من مدن سعودية أخرى حسب نوع السكراب وقيمته، دون حد أدنى ثابت — أرسل الصور ونوع السكراب والكمية واسم مدينتك عبر واتساب على +966 57 471 2106 للتأكيد. تشمل خدماتنا الاستلام المجاني من موقعك، والدفع النقدي الفوري، وإزالة سكراب هدم المباني والأنقاض. نأتي إليك في موقعك — لا توجد زيارات للمقر.",
         aboutDealHeading: "نتعامل في:",
         offerHeading: "✨ ما نقدمه",
         offer1: "دفع نقدي فوري عند الانتهاء",
@@ -403,8 +403,8 @@ const translations = {
         
         // ===== AREAS SECTION =====
         areasTitle: "المناطق التي <span>نخدمها في الرياض</span>",
-        areasSub: "نقدم خدمات جمع الخردة السريعة في جميع أحياء الرياض.",
-        areasMore: "📍 <strong style='color: #1a7a3a;'>+ المزيد من المناطق!</strong> اتصل بنا للنقل في أي مكان في الرياض.",
+        areasSub: "نقدم خدمات جمع الخردة السريعة في جميع أحياء الرياض. وللكميات الكبيرة يمكن ترتيب الاستلام من مدن سعودية أخرى حسب نوع السكراب وقيمته، دون حد أدنى ثابت — أرسل الصور ونوع السكراب والكمية واسم مدينتك عبر واتساب على +966 57 471 2106 للتأكيد.",
+        areasMore: "📍 <strong style='color: #1a7a3a;'>+ جميع أحياء الرياض!</strong> وللكميات الكبيرة في مدن أخرى، أرسل الصور والكمية واسم مدينتك واتساب للتأكيد.",
         
         // ===== FAQ SECTION =====
         faqTitle: "الأسئلة الشائعة",
@@ -418,7 +418,7 @@ const translations = {
         faq4Q: "🏗️ هل تقدمون خدمة هدم المباني؟",
         faq4A: "نعم! نقدم هدم المباني المجاني وإزالة الخردة للممتلكات. نقوم أيضاً بإزالة الهياكل الحديدية والأبواب والنوافذ ووحدات التكييف.",
         faq5Q: "📋 ما هي المناطق التي تخدمونها؟",
-        faq5A: "نخدم جميع مناطق الرياض بما في ذلك العليا والملز والنخيل والمروج والروضة وجميع الأحياء الأخرى في جميع أنحاء المدينة.",
+        faq5A: "نخدم جميع مناطق الرياض بما في ذلك العليا والملز والنخيل والمروج والروضة وجميع الأحياء الأخرى في جميع أنحاء المدينة. وللكميات الكبيرة يمكن ترتيب الاستلام من مدن سعودية أخرى حسب نوع السكراب وقيمته، دون حد أدنى ثابت — أرسل الصور ونوع السكراب والكمية واسم مدينتك عبر واتساب على +966 57 471 2106 للتأكيد.",
         faq6Q: "📞 كيف يمكنني الحصول على عرض سعر؟",
         faq6A: "اتصل بنا على <strong style='color: #1a7a3a;'>+966 57 471 2106</strong> أو استخدم نموذج الاتصال الخاص بنا. سنقدم لك عرض سعر مجاني في غضون دقائق!",
         
@@ -474,7 +474,7 @@ const translations = {
         
         // ===== CONTACT SECTION (HOME PAGE) =====
         contactTitle: "📞 اتصل أو <span>واتساب</span> اليوم",
-        contactSub: "نخدم جميع مناطق الرياض. احصل على عرض سعر مجاني في دقائق.",
+        contactSub: "نخدم جميع مناطق الرياض، وللكميات الكبيرة مدن أخرى بالاتفاق. احصل على عرض سعر مجاني في دقائق.",
         contactBtn: "📞 اتصل الآن: +966 57 471 2106",
         contactLocation: "📍 نخدم جميع أحياء الرياض — استلام من موقعك فقط، دون زيارات للمقر",
         contactHours: "🕒 مفتوح 24 ساعة، 7 أيام في الأسبوع",
@@ -621,9 +621,9 @@ const translations = {
         
         // ===== ABOUT SECTION (HOME PAGE) =====
         aboutTitle: "Maligayang Pagdating sa <span>Riyadh Scrap Solutions</span>",
-        aboutSub: "Ang iyong pinagkakatiwalaang kasosyo sa scrap sa Riyadh lamang — pickup mula sa iyong lokasyon sa lahat ng lugar sa Riyadh.",
+        aboutSub: "Ang iyong pinagkakatiwalaang kasosyo sa scrap na nakabase sa Riyadh — libreng pickup sa lahat ng lugar sa Riyadh; malalaking dami sa ibang lungsod ayon sa kasunduan.",
         aboutHeading: "Sino Kami",
-        aboutText: "Bumibili kami ng lahat ng uri ng scrap sa Riyadh lamang sa patas na presyo. Kasama sa serbisyo ang libreng pickup mula sa iyong lokasyon, instant cash, pagtanggal ng demolition scrap at basura. Kami ang pupunta sa iyo — walang walk-in visits.",
+        aboutText: "Bumibili kami ng lahat ng uri ng scrap sa lahat ng lugar sa Riyadh sa patas na presyo. Para sa malalaking/bulk na dami, maaaring ayusin ang pickup sa ibang lungsod sa Saudi depende sa uri at halaga ng scrap (walang fixed minimum) — ipadala ang mga larawan, uri, dami at lungsod sa WhatsApp +966 57 471 2106 upang kumpirmahin. Kasama sa serbisyo ang libreng pickup mula sa iyong lokasyon, instant cash, pagtanggal ng demolition scrap at basura. Kami ang pupunta sa iyo — walang walk-in visits.",
         aboutDealHeading: "Nakikitungo kami sa:",
         offerHeading: "✨ Ano ang Inaalok Namin",
         offer1: "Instant cash payment pagkatapos ng pickup",
@@ -697,8 +697,8 @@ const translations = {
         
         // ===== AREAS SECTION =====
         areasTitle: "Mga Lugar na <span>Pinaglilingkuran Namin sa Riyadh</span>",
-        areasSub: "Nagbibigay kami ng mabilis na serbisyo sa pagkuha ng scrap sa lahat ng kapitbahayan sa Riyadh.",
-        areasMore: "📍 <strong style='color: #1a7a3a;'>+ Marami pang Lugar!</strong> Tumawag sa amin para sa pickup kahit saan sa Riyadh.",
+        areasSub: "Nagbibigay kami ng mabilis na serbisyo sa pagkuha ng scrap sa lahat ng kapitbahayan sa Riyadh. Para sa malalaking/bulk na dami, maaaring ayusin ang pickup sa ibang lungsod sa Saudi depende sa uri at halaga ng scrap (walang fixed minimum) — ipadala ang mga larawan, uri, dami at lungsod sa WhatsApp +966 57 471 2106 upang kumpirmahin.",
+        areasMore: "📍 <strong style='color: #1a7a3a;'>+ Lahat ng Lugar sa Riyadh!</strong> Para sa malalaking dami sa ibang lungsod, i-WhatsApp ang larawan, dami at lungsod upang kumpirmahin.",
         
         // ===== FAQ SECTION =====
         faqTitle: "Mga Madalas Itanong",
@@ -712,7 +712,7 @@ const translations = {
         faq4Q: "🏗️ Nag-aalok ba kayo ng demolisyon ng gusali?",
         faq4A: "Oo! Nag-aalok kami ng libreng demolisyon ng gusali at pagtatanggal ng scrap para sa mga ari-arian. Inaalis din namin ang mga estruktura ng bakal, pinto, bintana, at mga unit ng AC.",
         faq5Q: "📋 Anong mga lugar ang pinaglilingkuran ninyo?",
-        faq5A: "Pinaglilingkuran namin ang lahat ng lugar ng Riyadh kabilang ang Al Olaya, Al Malaz, Al Nakheel, Al Muruj, Al Rawdah, at lahat ng iba pang kapitbahayan sa buong lungsod.",
+        faq5A: "Pinaglilingkuran namin ang lahat ng lugar ng Riyadh kabilang ang Al Olaya, Al Malaz, Al Nakheel, Al Muruj, Al Rawdah, at lahat ng iba pang kapitbahayan sa buong lungsod. Para sa malalaking/bulk na dami, maaaring ayusin ang pickup sa ibang lungsod sa Saudi depende sa uri at halaga ng scrap (walang fixed minimum) — ipadala ang mga larawan, uri, dami at lungsod sa WhatsApp +966 57 471 2106 upang kumpirmahin.",
         faq6Q: "📞 Paano ako makakakuha ng quote?",
         faq6A: "Tumawag sa amin sa <strong style='color: #1a7a3a;'>+966 57 471 2106</strong> o gamitin ang aming form sa pakikipag-ugnayan. Bibigyan ka namin ng libreng quote sa loob ng ilang minuto!",
         
@@ -768,7 +768,7 @@ const translations = {
         
         // ===== CONTACT SECTION (HOME PAGE) =====
         contactTitle: "📞 Tumawag o <span>WhatsApp</span> Ngayon",
-        contactSub: "Naglilingkod sa lahat ng lugar sa Riyadh. Kumuha ng libreng quote sa ilang minuto.",
+        contactSub: "Naglilingkod sa lahat ng lugar sa Riyadh; malalaking dami sa ibang lungsod ayon sa kasunduan. Kumuha ng libreng quote sa ilang minuto.",
         contactBtn: "📞 Tumawag Ngayon: +966 57 471 2106",
         contactLocation: "📍 Serving all areas of Riyadh — pickup only, no walk-in visits",
         contactHours: "🕒 Bukas 24 oras, 7 araw",
@@ -915,9 +915,9 @@ const translations = {
         
         // ===== ABOUT SECTION (HOME PAGE) =====
         aboutTitle: "<span>रियाद स्क्रैप सॉल्यूशंस</span> में आपका स्वागत है",
-        aboutSub: "रियाद में ही आपका भरोसेमंद स्क्रैप पार्टनर — आपके स्थान से पिकअप, रियाद के सभी इलाकों में।",
+        aboutSub: "रियाद स्थित आपका भरोसेमंद स्क्रैप पार्टनर — रियाद के सभी इलाकों में मुफ्त पिकअप; बड़ी मात्रा अन्य शहरों में व्यवस्था से।",
         aboutHeading: "हम कौन हैं",
-        aboutText: "हम केवल रियाद में सभी प्रकार का स्क्रैप उचित बाज़ार भाव पर खरीदते हैं। हमारी सेवाओं में आपके स्थान से मुफ्त पिकअप, तुरंत नकद भुगतान, भवन विध्वंस स्क्रैप और कचरा हटाना शामिल है। हम आपके पास आते हैं — वॉक-इन विज़िट नहीं है।",
+        aboutText: "हम रियाद के सभी इलाकों में सभी प्रकार का स्क्रैप उचित बाज़ार भाव पर खरीदते हैं। बड़ी/बल्क मात्रा के लिए, स्क्रैप के प्रकार और मूल्य के आधार पर अन्य सऊदी शहरों में पिकअप की व्यवस्था हो सकती है (कोई निश्चित न्यूनतम नहीं) — पुष्टि के लिए WhatsApp +966 57 471 2106 पर फ़ोटो, प्रकार, मात्रा और अपना शहर भेजें। हमारी सेवाओं में आपके स्थान से मुफ्त पिकअप, तुरंत नकद भुगतान, भवन विध्वंस स्क्रैप और कचरा हटाना शामिल है। हम आपके पास आते हैं — वॉक-इन विज़िट नहीं है।",
         aboutDealHeading: "हम इसमें कारोबार करते हैं:",
         offerHeading: "✨ हम क्या प्रदान करते हैं",
         offer1: "पिकअप पूरा होने पर तुरंत नकद भुगतान",
@@ -991,8 +991,8 @@ const translations = {
         
         // ===== AREAS SECTION =====
         areasTitle: "रियाद में हम <span>किन क्षेत्रों में सेवा देते हैं</span>",
-        areasSub: "हम रियाद के सभी पड़ोस में तेज स्क्रैप पिकअप सेवाएँ प्रदान करते हैं।",
-        areasMore: "📍 <strong style='color: #1a7a3a;'>+ और भी कई क्षेत्र!</strong> रियाद में कहीं भी पिकअप के लिए हमें कॉल करें।",
+        areasSub: "हम रियाद के सभी पड़ोस में तेज स्क्रैप पिकअप सेवाएँ प्रदान करते हैं। बड़ी/बल्क मात्रा के लिए, स्क्रैप के प्रकार और मूल्य के आधार पर अन्य सऊदी शहरों में पिकअप की व्यवस्था हो सकती है (कोई निश्चित न्यूनतम नहीं) — पुष्टि के लिए WhatsApp +966 57 471 2106 पर फ़ोटो, प्रकार, मात्रा और अपना शहर भेजें।",
+        areasMore: "📍 <strong style='color: #1a7a3a;'>+ रियाद के सभी क्षेत्र!</strong> अन्य शहरों में बड़ी मात्रा के लिए WhatsApp पर फ़ोटो, मात्रा और शहर भेजकर पुष्टि करें।",
         
         // ===== FAQ SECTION =====
         faqTitle: "अक्सर पूछे जाने वाले <span>प्रश्न</span>",
@@ -1006,7 +1006,7 @@ const translations = {
         faq4Q: "🏗️ क्या आप भवन विध्वंस की पेशकश करते हैं?",
         faq4A: "हाँ! हम संपत्तियों के लिए मुफ्त भवन विध्वंस और स्क्रैप हटाने की पेशकश करते हैं। हम स्टील संरचनाओं, दरवाजों, खिड़कियों, और एसी यूनिट को भी हटाते हैं।",
         faq5Q: "📋 आप किन क्षेत्रों में सेवा देते हैं?",
-        faq5A: "हम रियाद के सभी क्षेत्रों में सेवा देते हैं जिसमें अल ओलाया, अल मलाज़, अल नखील, अल मुरुज, अल रावदाह, और शहर भर के सभी अन्य पड़ोस शामिल हैं।",
+        faq5A: "हम रियाद के सभी क्षेत्रों में सेवा देते हैं जिसमें अल ओलाया, अल मलाज़, अल नखील, अल मुरुज, अल रावदाह, और शहर भर के सभी अन्य पड़ोस शामिल हैं। बड़ी/बल्क मात्रा के लिए, स्क्रैप के प्रकार और मूल्य के आधार पर अन्य सऊदी शहरों में पिकअप की व्यवस्था हो सकती है (कोई निश्चित न्यूनतम नहीं) — पुष्टि के लिए WhatsApp +966 57 471 2106 पर फ़ोटो, प्रकार, मात्रा और अपना शहर भेजें।",
         faq6Q: "📞 मैं कोट कैसे प्राप्त कर सकता हूँ?",
         faq6A: "हमें <strong style='color: #1a7a3a;'>+966 57 471 2106</strong> पर कॉल करें या हमारे संपर्क फॉर्म का उपयोग करें। हम आपको मिनटों के भीतर एक मुफ्त कोट देंगे!",
         
@@ -1062,7 +1062,7 @@ const translations = {
         
         // ===== CONTACT SECTION (HOME PAGE) =====
         contactTitle: "📞 आज <span>कॉल या WhatsApp करें</span>",
-        contactSub: "रियाद के सभी क्षेत्रों में सेवा। मिनटों में एक मुफ्त कोट प्राप्त करें।",
+        contactSub: "रियाद के सभी क्षेत्रों में सेवा; बड़ी मात्रा अन्य शहरों में व्यवस्था से। मिनटों में एक मुफ्त कोट प्राप्त करें।",
         contactBtn: "📞 अभी कॉल करें: +966 57 471 2106",
         contactLocation: "📍 रियाद के सभी इलाकों में सेवा — केवल आपके स्थान से पिकअप, वॉक-इन विज़िट नहीं",
         contactHours: "🕒 24 घंटे, सप्ताह के 7 दिन खुला",
