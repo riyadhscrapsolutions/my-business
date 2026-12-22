@@ -23,7 +23,7 @@ const translations = {
         // ===== HERO SECTION =====
         heroBadge: "📍 Serving All Areas of Riyadh",
         heroTitle: "Riyadh Scrap Solutions – <span>Professional</span> Scrap Buyer in Riyadh",
-        heroSubtitle: 'We buy all types of scrap — copper, aluminum, steel, cars, and more. <strong>Free pickup</strong> &amp; instant cash payment.',
+        heroSubtitle: 'We buy all types of scrap — copper, aluminum, steel, and more. <strong>Free pickup</strong> &amp; instant cash payment.',
         heroBtnCall: "📞 Call for Quote",
         heroBtnWhatsApp: "💬 WhatsApp Us",
         
@@ -75,7 +75,7 @@ const translations = {
         // ===== REVIEWS SECTION =====
         reviewsTitle: "What Our <span>Customers Say</span>",
         reviewsSub: "Real reviews from real customers in Riyadh.",
-        review1Text: '"Excellent service! They came to my location within an hour, gave me a fair price for my old car, and paid cash immediately. Highly recommend!"',
+        review1Text: '"Excellent service! They came to my location within an hour, gave me a fair price for my scrap metal, and paid cash immediately. Highly recommend!"',
         review1Name: "Ahmed Al-Otaibi",
         review1Date: "2 weeks ago",
         review2Text: '"Best scrap dealer in Riyadh! I had a lot of copper and aluminum from my renovation project. They gave me the best rate and did free pickup. Will use again."',
@@ -116,7 +116,7 @@ const translations = {
         faqTitle: "Frequently Asked <span>Questions</span>",
         faqSub: "Find answers to common questions about our scrap buying services.",
         faq1Q: "🔴 What types of scrap do you buy?",
-        faq1A: "We buy all types of scrap including copper, aluminum, steel, iron, AC units, batteries, electrical cables, computers, vehicle spare parts, CCTV cameras, medical equipment, and much more.",
+        faq1A: "We buy all types of scrap including copper, aluminum, steel, iron, AC units, batteries, electrical cables, computers, metal spare parts, CCTV cameras, medical equipment, and much more.",
         faq2Q: "🚚 Do you offer free pickup?",
         faq2A: "Yes! We provide completely free scrap pickup anywhere in Riyadh. Just call us and we'll come to your location.",
         faq3Q: "💰 How quickly do you pay?",
@@ -159,7 +159,7 @@ const translations = {
         scrapOption6: "Used Batteries",
         scrapOption7: "Used Engine Oil",
         scrapOption8: "Damaged Equipment",
-        scrapOption9: "Vehicle Spare Parts",
+        scrapOption9: "Metal Spare Parts",
         scrapOption10: "Damaged Computers",
         scrapOption11: "CCTV Cameras / DVRs",
         scrapOption12: "AC Units / Compressors",
@@ -317,7 +317,7 @@ const translations = {
         // ===== HERO SECTION =====
         heroBadge: "📍 نخدم جميع مناطق الرياض",
         heroTitle: "حلول الخردة الرياض – <span>مشتري</span> خردة محترف في الرياض",
-        heroSubtitle: 'نشتري جميع أنواع الخردة — النحاس، الألومنيوم، الحديد، السيارات، والمزيد. <strong>نقل مجاني</strong> ودفع نقدي فوري.',
+        heroSubtitle: 'نشتري جميع أنواع الخردة — النحاس، الألومنيوم، الحديد، والمزيد. <strong>نقل مجاني</strong> ودفع نقدي فوري.',
         heroBtnCall: "📞 اتصل للحصول على عرض سعر",
         heroBtnWhatsApp: "💬 راسلنا على واتساب",
         
@@ -369,7 +369,7 @@ const translations = {
         // ===== REVIEWS SECTION =====
         reviewsTitle: "ماذا يقول <span>عملاؤنا</span>",
         reviewsSub: "آراء حقيقية من عملاء حقيقيين في الرياض.",
-        review1Text: '"خدمة ممتازة! جاؤوا إلى موقعي خلال ساعة، أعطوني سعراً عادلاً لسيارتي القديمة، ودفعوا نقداً فوراً. أنصح بهم بشدة!"',
+        review1Text: '"خدمة ممتازة! جاؤوا إلى موقعي خلال ساعة، أعطوني سعراً عادلاً لخردتي المعدنية، ودفعوا نقداً فوراً. أنصح بهم بشدة!"',
         review1Name: "أحمد العتيبي",
         review1Date: "منذ أسبوعين",
         review2Text: '"أفضل تاجر خردة في الرياض! كان لدي الكثير من النحاس والألومنيوم من مشروع التجديد. أعطوني أفضل سعر وقدموا نقل مجاني. سأستخدمهم مرة أخرى."',
@@ -410,7 +410,7 @@ const translations = {
         faqTitle: "الأسئلة الشائعة",
         faqSub: "ابحث عن إجابات للأسئلة الشائعة حول خدمات شراء الخردة.",
         faq1Q: "🔴 ما هي أنواع الخردة التي تشترونها؟",
-        faq1A: "نشتري جميع أنواع الخردة بما في ذلك النحاس والألومنيوم والحديد ووحدات التكييف والبطاريات والكابلات الكهربائية وأجهزة الكمبيوتر وقطع غيار المركبات وكاميرات المراقبة والمعدات الطبية وغير ذلك الكثير.",
+        faq1A: "نشتري جميع أنواع الخردة بما في ذلك النحاس والألومنيوم والحديد ووحدات التكييف والبطاريات والكابلات الكهربائية وأجهزة الكمبيوتر وقطع غيار معدنية وكاميرات المراقبة والمعدات الطبية وغير ذلك الكثير.",
         faq2Q: "🚚 هل تقدمون خدمة نقل مجانية؟",
         faq2A: "نعم! نقدم خدمة نقل خردة مجانية تماماً في أي مكان في الرياض. فقط اتصل بنا وسنأتي إلى موقعك.",
         faq3Q: "💰 كم سرعة الدفع؟",
@@ -453,7 +453,7 @@ const translations = {
         scrapOption6: "بطاريات مستعملة",
         scrapOption7: "زيت محرك مستعمل",
         scrapOption8: "معدات تالفة",
-        scrapOption9: "قطع غيار مركبات",
+        scrapOption9: "قطع غيار معدنية",
         scrapOption10: "أجهزة كمبيوتر تالفة",
         scrapOption11: "كاميرات مراقبة / مسجلات",
         scrapOption12: "وحدات تكييف / ضواغط",
@@ -611,7 +611,7 @@ const translations = {
         // ===== HERO SECTION =====
         heroBadge: "📍 Naglilingkod sa Lahat ng Lugar ng Riyadh",
         heroTitle: "Riyadh Scrap Solutions – <span>Propesyonal</span> na Mamimili ng Scrap sa Riyadh",
-        heroSubtitle: 'Bumibili kami ng lahat ng uri ng scrap — tanso, aluminyo, bakal, kotse, at marami pa. <strong>Libreng pickup</strong> at instant cash payment.',
+        heroSubtitle: 'Bumibili kami ng lahat ng uri ng scrap — tanso, aluminyo, bakal, at marami pa. <strong>Libreng pickup</strong> at instant cash payment.',
         heroBtnCall: "📞 Tumawag para sa Quote",
         heroBtnWhatsApp: "💬 I-WhatsApp Kami",
         
@@ -663,7 +663,7 @@ const translations = {
         // ===== REVIEWS SECTION =====
         reviewsTitle: "Ang Sinasabi ng Aming <span>Mga Customer</span>",
         reviewsSub: "Tunay na mga review mula sa tunay na mga customer sa Riyadh.",
-        review1Text: '"Napakahusay na serbisyo! Dumating sila sa aking lokasyon sa loob ng isang oras, nagbigay ng patas na presyo para sa aking lumang kotse, at nagbayad ng cash kaagad. Lubos na inirerekomenda!"',
+        review1Text: '"Napakahusay na serbisyo! Dumating sila sa aking lokasyon sa loob ng isang oras, nagbigay ng patas na presyo para sa aking scrap metal, at nagbayad ng cash kaagad. Lubos na inirerekomenda!"',
         review1Name: "Ahmed Al-Otaibi",
         review1Date: "2 linggo ang nakalipas",
         review2Text: '"Pinakamahusay na dealer ng scrap sa Riyadh! Marami akong tanso at aluminyo mula sa aking proyekto sa pagsasaayos. Binigyan nila ako ng pinakamahusay na rate at gumawa ng libreng pickup. Gagamitin ko ulit."',
@@ -704,7 +704,7 @@ const translations = {
         faqTitle: "Mga Madalas Itanong",
         faqSub: "Maghanap ng mga sagot sa karaniwang tanong tungkol sa aming mga serbisyo sa pagbili ng scrap.",
         faq1Q: "🔴 Anong mga uri ng scrap ang binibili ninyo?",
-        faq1A: "Bumibili kami ng lahat ng uri ng scrap kabilang ang tanso, aluminyo, bakal, mga unit ng AC, baterya, mga kable ng kuryente, kompyuter, mga piyeza ng sasakyan, mga CCTV camera, kagamitang medikal, at marami pang iba.",
+        faq1A: "Bumibili kami ng lahat ng uri ng scrap kabilang ang tanso, aluminyo, bakal, mga unit ng AC, baterya, mga kable ng kuryente, kompyuter, mga piyezang metal, mga CCTV camera, kagamitang medikal, at marami pang iba.",
         faq2Q: "🚚 Nag-aalok ba kayo ng libreng pickup?",
         faq2A: "Oo! Nagbibigay kami ng ganap na libreng pagkuha ng scrap kahit saan sa Riyadh. Tumawag lang sa amin at pupunta kami sa iyong lokasyon.",
         faq3Q: "💰 Gaano kabilis kayo nagbabayad?",
@@ -747,7 +747,7 @@ const translations = {
         scrapOption6: "Ginamit na Baterya",
         scrapOption7: "Ginamit na Langis ng Makina",
         scrapOption8: "Nasira na Kagamitan",
-        scrapOption9: "Mga Piyeza ng Sasakyan",
+        scrapOption9: "Mga Piyezang Metal",
         scrapOption10: "Nasira na Kompyuter",
         scrapOption11: "CCTV Camera / DVRs",
         scrapOption12: "AC Units / Compressor",
@@ -905,7 +905,7 @@ const translations = {
         // ===== HERO SECTION =====
         heroBadge: "📍 रियाद के सभी क्षेत्रों में सेवा",
         heroTitle: "रियाद स्क्रैप सॉल्यूशंस – <span>पेशेवर</span> स्क्रैप खरीदार रियाद में",
-        heroSubtitle: 'हम सभी प्रकार के स्क्रैप खरीदते हैं — तांबा, एल्यूमीनियम, स्टील, कारें, और भी बहुत कुछ। <strong>मुफ्त पिकअप</strong> और तुरंत नकद भुगतान।',
+        heroSubtitle: 'हम सभी प्रकार के स्क्रैप खरीदते हैं — तांबा, एल्यूमीनियम, स्टील, और भी बहुत कुछ। <strong>मुफ्त पिकअप</strong> और तुरंत नकद भुगतान।',
         heroBtnCall: "📞 कोट के लिए कॉल करें",
         heroBtnWhatsApp: "💬 WhatsApp पर संपर्क करें",
         
@@ -957,7 +957,7 @@ const translations = {
         // ===== REVIEWS SECTION =====
         reviewsTitle: "हमारे <span>ग्राहक क्या कहते हैं</span>",
         reviewsSub: "रियाद में वास्तविक ग्राहकों से वास्तविक समीक्षाएँ।",
-        review1Text: '"उत्कृष्ट सेवा! वे एक घंटे के भीतर मेरे स्थान पर आए, मेरी पुरानी कार के लिए उचित मूल्य दिया, और तुरंत नकद भुगतान किया। अत्यधिक अनुशंसा करते हैं!"',
+        review1Text: '"उत्कृष्ट सेवा! वे एक घंटे के भीतर मेरे स्थान पर आए, मेरे स्क्रैप मेटल के लिए उचित मूल्य दिया, और तुरंत नकद भुगतान किया। अत्यधिक अनुशंसा करते हैं!"',
         review1Name: "अहमद अल-ओतैबी",
         review1Date: "2 सप्ताह पहले",
         review2Text: '"रियाद में सबसे अच्छा स्क्रैप डीलर! मेरे नवीनीकरण परियोजना से मेरे पास बहुत सारा तांबा और एल्यूमीनियम था। उन्होंने मुझे सबसे अच्छी दर दी और मुफ्त पिकअप किया। फिर से उपयोग करूंगा।"',
@@ -998,7 +998,7 @@ const translations = {
         faqTitle: "अक्सर पूछे जाने वाले <span>प्रश्न</span>",
         faqSub: "हमारी स्क्रैप खरीद सेवाओं के बारे में सामान्य प्रश्नों के उत्तर खोजें।",
         faq1Q: "🔴 आप किस प्रकार का स्क्रैप खरीदते हैं?",
-        faq1A: "हम सभी प्रकार के स्क्रैप खरीदते हैं जिसमें तांबा, एल्यूमीनियम, स्टील, लोहा, एसी यूनिट, बैटरियाँ, विद्युत केबल, कंप्यूटर, वाहन स्पेयर पार्ट्स, सीसीटीवी कैमरे, चिकित्सा उपकरण, और बहुत कुछ शामिल है।",
+        faq1A: "हम सभी प्रकार के स्क्रैप खरीदते हैं जिसमें तांबा, एल्यूमीनियम, स्टील, लोहा, एसी यूनिट, बैटरियाँ, विद्युत केबल, कंप्यूटर, धातु स्पेयर पार्ट्स, सीसीटीवी कैमरे, चिकित्सा उपकरण, और बहुत कुछ शामिल है।",
         faq2Q: "🚚 क्या आप मुफ्त पिकअप प्रदान करते हैं?",
         faq2A: "हाँ! हम रियाद में कहीं भी पूरी तरह से मुफ्त स्क्रैप पिकअप प्रदान करते हैं। बस हमें कॉल करें और हम आपके स्थान पर आएंगे।",
         faq3Q: "💰 आप कितनी जल्दी भुगतान करते हैं?",
@@ -1041,7 +1041,7 @@ const translations = {
         scrapOption6: "प्रयुक्त बैटरियाँ",
         scrapOption7: "प्रयुक्त इंजन ऑयल",
         scrapOption8: "क्षतिग्रस्त उपकरण",
-        scrapOption9: "वाहन स्पेयर पार्ट्स",
+        scrapOption9: "धातु स्पेयर पार्ट्स",
         scrapOption10: "क्षतिग्रस्त कंप्यूटर",
         scrapOption11: "सीसीटीवी कैमरे / डीवीआर",
         scrapOption12: "एसी यूनिट / कंप्रेसर",
